@@ -62,6 +62,7 @@ Most recently, I engineered solutions for the [UNIQLO](https://uniqlo.com) e-com
 ![pi](https://img.shields.io/badge/pi-000?logo=pinetwork&logoColor=fff)
 ![opencode](https://img.shields.io/badge/opencode-000?logo=framework&logoColor=fff)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=fff)
+hermes, commandcode, etc.
 
 ### Frameworks & Libraries
 
@@ -273,10 +274,6 @@ More libraries and tools I've used are in my [GitHub Stars lists](https://github
 ![Ghostty](https://custom-icon-badges.demolab.com/badge/Ghostty-0000ff?logo=ghostty_term)
 ![Warp](https://img.shields.io/badge/Warp-01A4FF?logo=warp&logoColor=fff)
 ![WezTerm](https://img.shields.io/badge/WezTerm-4E49EE?logo=wezterm&logoColor=fff)
-
-### GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=normful&count_private=true&show_icons=true" alt="github stats"/>
 
 ### Contact
 
